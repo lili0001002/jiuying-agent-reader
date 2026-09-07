@@ -1,0 +1,7 @@
+# Jiuying Research Terminal
+
+> Sanitized public read-only research snapshot.
+
+- [Server-rendered HTML](https://lili0001002.github.io/jiuying-agent-reader/): Read the complete snapshot.
+- [Markdown snapshot](https://lili0001002.github.io/jiuying-agent-reader/public.md): Preferred format for language models.
+- [JSON snapshot](https://lili0001002.github.io/jiuying-agent-reader/snapshot.json): Structured public report data.
