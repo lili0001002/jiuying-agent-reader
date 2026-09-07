@@ -2,7 +2,7 @@
 
 Sanitized, read-only research snapshot for browsers and coding agents. No administrative endpoints, raw reports, credentials, or write operations are published.
 
-[Rendered site](https://lili0001002.github.io/jiuying-agent-reader/) | [Full Markdown](https://lili0001002.github.io/jiuying-agent-reader/public.md) | [Structured JSON](https://lili0001002.github.io/jiuying-agent-reader/snapshot.json)
+[Rendered site](https://lili0001002.github.io/jiuying-agent-reader/) | [Agent text](https://lili0001002.github.io/jiuying-agent-reader/public.txt) | [Full Markdown](https://lili0001002.github.io/jiuying-agent-reader/public.md) | [Structured JSON](https://lili0001002.github.io/jiuying-agent-reader/snapshot.json)
 
 # Jiuying Research Terminal
 
